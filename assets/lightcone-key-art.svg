@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+<title id="title">LIGHTCONE civilization key art</title>
+<desc id="desc">An original luminous civilization observatory opens a cone of possible futures across six constellations.</desc>
+<defs>
+  <radialGradient id="space"><stop stop-color="#123c59"/><stop offset=".46" stop-color="#07172b"/><stop offset="1" stop-color="#020610"/></radialGradient>
+  <linearGradient id="cone" x1="0" y1="1" x2=".5" y2="0"><stop stop-color="#65d8ff" stop-opacity=".03"/><stop offset=".48" stop-color="#70e1a1" stop-opacity=".19"/><stop offset="1" stop-color="#ffd166" stop-opacity=".78"/></linearGradient>
+  <linearGradient id="city" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#65d8ff"/><stop offset="1" stop-color="#10253a"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="soft"><feGaussianBlur stdDeviation="26"/></filter>
+</defs>
+<circle cx="450" cy="450" r="420" fill="url(#space)" stroke="#65d8ff" stroke-opacity=".18" stroke-width="3"/>
+<circle cx="450" cy="450" r="320" fill="none" stroke="#65d8ff" stroke-opacity=".13" stroke-width="3" stroke-dasharray="7 15"/>
+<circle cx="450" cy="450" r="225" fill="none" stroke="#ffd166" stroke-opacity=".15" stroke-width="3"/>
+<path d="M450 724L132 135Q450-55 768 135z" fill="url(#cone)"/>
+<path d="M450 724L245 120M450 724L655 120" stroke="#ffd166" stroke-opacity=".5" stroke-width="4" filter="url(#glow)"/>
+<ellipse cx="450" cy="174" rx="192" ry="73" fill="#ffd166" opacity=".11" filter="url(#soft)"/>
+<circle cx="450" cy="146" r="37" fill="#ffd166" filter="url(#glow)"/>
+<circle cx="450" cy="146" r="13" fill="#fff8cf"/>
+<g fill="none" stroke-linecap="round">
+  <path d="M450 655C333 594 282 495 298 381" stroke="#65d8ff" stroke-width="6"/>
+  <path d="M450 655C568 594 620 494 603 379" stroke="#70e1a1" stroke-width="6"/>
+  <path d="M450 655C450 540 450 416 450 264" stroke="#ffd166" stroke-width="7"/>
+  <path d="M450 546C374 512 340 454 347 397" stroke="#ff8f8f" stroke-width="5"/>
+  <path d="M450 546C526 511 558 452 551 397" stroke="#b99cff" stroke-width="5"/>
+</g>
+<g filter="url(#glow)">
+  <circle cx="450" cy="655" r="15" fill="#ffd166"/><circle cx="298" cy="381" r="12" fill="#65d8ff"/><circle cx="603" cy="379" r="12" fill="#70e1a1"/>
+  <circle cx="347" cy="397" r="11" fill="#ff8f8f"/><circle cx="551" cy="397" r="11" fill="#b99cff"/><circle cx="450" cy="264" r="12" fill="#ffd166"/>
+</g>
+<g transform="translate(205 647)">
+  <path d="M0 112h490v62H0z" fill="#06101d"/>
+  <path d="M15 112V75h31v37M55 112V42h48v70M112 112V64h38v48M160 112V16h55v96M226 112V56h42v56M278 112V28h64v84M353 112V68h39v44M405 112V49h54v63M467 112V83h23" fill="url(#city)" stroke="#65d8ff" stroke-opacity=".45" stroke-width="3"/>
+  <path d="M171 16l17-38 17 38M296 28l14-25 15 25" fill="#ffd166" opacity=".85"/>
+  <path d="M82 42V20h-9M375 68V43h10" stroke="#70e1a1" stroke-width="4"/>
+</g>
+<g transform="translate(391 650)">
+  <circle cx="59" cy="63" r="47" fill="#0c2135" stroke="#ffd166" stroke-width="5"/>
+  <circle cx="59" cy="63" r="19" fill="#06101d" stroke="#65d8ff" stroke-width="4"/>
+  <path d="M59 16V0M59 126v16M12 63h-16M106 63h16M27 30L15 18M91 96l12 12M91 30l12-12M27 96l-12 12" stroke="#ffd166" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g fill="#eaf4ff" opacity=".7">
+  <circle cx="180" cy="236" r="4"/><circle cx="713" cy="247" r="5"/><circle cx="157" cy="488" r="3"/><circle cx="744" cy="521" r="4"/>
+  <circle cx="259" cy="168" r="3"/><circle cx="631" cy="163" r="3"/><circle cx="716" cy="367" r="3"/><circle cx="201" cy="345" r="4"/>
+</g>
+<path d="M149 165c57-81 130-126 223-145M751 165C692 83 620 38 528 20" fill="none" stroke="#b99cff" stroke-opacity=".22" stroke-width="3" stroke-dasharray="5 11"/>
+</svg>

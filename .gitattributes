@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.zip binary
+
+# Preserve immutable release receipts byte-for-byte; their SHA-256 values cover exact bytes.
+artifacts/release-candidate-*/manifest.json binary
+artifacts/release-candidate-*/browser-proof.json binary
+artifacts/release-candidate-*/SHA256SUMS.txt binary

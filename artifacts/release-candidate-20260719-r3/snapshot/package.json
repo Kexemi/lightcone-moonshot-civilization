@@ -1,0 +1,11 @@
+{
+  "name": "lightcone-moonshot-civilization",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/game-engine.test.mjs tests/balance-simulation.test.mjs tests/static-contract.test.mjs",
+    "test:browser": "node tests/browser-playthrough.mjs",
+    "verify": "npm test && npm run test:browser"
+  }
+}

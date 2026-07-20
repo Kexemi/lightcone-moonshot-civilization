@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" role="img" aria-labelledby="title desc">
+<title id="title">Model Monday</title><desc id="desc">A parade of model cartridges arrives faster than a committee can stamp them.</desc>
+<defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102a45"/><stop offset="1" stop-color="#050a14"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".55" stop-color="#ffd166"/><stop offset="1" stop-color="#c9822d"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9fbff"/><stop offset="1" stop-color="#65d8ff"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1ffe9"/><stop offset="1" stop-color="#70e1a1"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="520" height="560" fill="url(#night)"/><circle cx="421" cy="87" r="48" fill="#ffd166" opacity=".14"/><path d="M0 429C108 364 187 443 290 390s150-10 230-55v225H0z" fill="#0d2836"/>
+<path d="M63 108h171v280H63z" fill="#102c43" stroke="#65d8ff" stroke-width="5" rx="22"/><text x="91" y="149" fill="#65d8ff" font-family="monospace" font-size="17">COMMITTEE</text>
+<path d="M88 179h118M88 214h118M88 249h118M88 284h78M88 319h105" stroke="#8fa6bb" stroke-width="8" stroke-linecap="round" opacity=".5"/>
+<g transform="translate(267 95)"><rect x="0" y="0" width="116" height="150" rx="17" fill="#1d4058" stroke="#70e1a1" stroke-width="5"/><text x="21" y="78" fill="#e1ffe9" font-family="monospace" font-size="31" font-weight="bold">M1</text><path d="M20 122h76" stroke="#70e1a1" stroke-width="7"/></g>
+<g transform="translate(328 204)"><rect x="0" y="0" width="116" height="150" rx="17" fill="#493c27" stroke="#ffd166" stroke-width="5"/><text x="21" y="78" fill="#fff0a6" font-family="monospace" font-size="31" font-weight="bold">M2</text><path d="M20 122h76" stroke="#ffd166" stroke-width="7"/></g>
+<g transform="translate(381 318)"><rect x="0" y="0" width="116" height="150" rx="17" fill="#403153" stroke="#b99cff" stroke-width="5"/><text x="21" y="78" fill="#f0dbff" font-family="monospace" font-size="31" font-weight="bold">M3</text><path d="M20 122h76" stroke="#b99cff" stroke-width="7"/></g>
+<path d="M235 182c63 3 73 40 97 75" fill="none" stroke="#ff8f8f" stroke-width="6" stroke-dasharray="9 9"/>
+</svg>

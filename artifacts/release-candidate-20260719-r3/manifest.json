@@ -1,0 +1,302 @@
+{
+  "candidate": "release-candidate-20260719-r3",
+  "created_at": "2026-07-19",
+  "release_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 221,
+      "sha256": "f78bb1b1d733bfb5f3e1695a2faa4f24720575560a281bd4cafb58f98e081686"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3267,
+      "sha256": "4e8bb0ee7a9b730326b961ad0575c3f2d901fc1d8b80ca029439184fb52de75d"
+    },
+    {
+      "path": "assets/events/abundance-paradox.svg",
+      "bytes": 1916,
+      "sha256": "f203cba1c3ef92db186968ceb6dccfbb9e5d42e3f9e7ce797bb8ec297e0e4a74"
+    },
+    {
+      "path": "assets/events/bunny-protocol.svg",
+      "bytes": 2558,
+      "sha256": "6e773f1a549f6a40236317a702506b8ea9ac7f6eff39c1814049b09080b74dd7"
+    },
+    {
+      "path": "assets/events/giant-rfp.svg",
+      "bytes": 1992,
+      "sha256": "b0ceaeebbfc29b74798bec073de9215c465d2be460000723dfd7dfc6b0350847"
+    },
+    {
+      "path": "assets/events/last-switch.svg",
+      "bytes": 1920,
+      "sha256": "01f58c6354ebdfbad137a7e2f672c07ea2630491f5b4ba17ac85cad1e4c2c19e"
+    },
+    {
+      "path": "assets/events/model-monday.svg",
+      "bytes": 2525,
+      "sha256": "b36db735d90d222e3b423afe01e8a57ae7c3a119d952ff2405d665607f63a87b"
+    },
+    {
+      "path": "assets/events/muddle-hearing.svg",
+      "bytes": 1794,
+      "sha256": "437269ae7759eb066a525b8f73fabc232d5d0786907e28f3e330c4c12c83a796"
+    },
+    {
+      "path": "assets/events/orchid-server.svg",
+      "bytes": 1981,
+      "sha256": "8859fc9d7934428f70fed0e5f35f2d48bfd826e52788fbd7a3b14a15ea444441"
+    },
+    {
+      "path": "assets/events/prize-beacon.svg",
+      "bytes": 1864,
+      "sha256": "2b99a3e3dc33724013757e074dcc774ab41dfb2dda211d6b00854da8468c9bbb"
+    },
+    {
+      "path": "assets/events/reflexive-forecast.svg",
+      "bytes": 1778,
+      "sha256": "372852e6a41636090ee6e72120eba291f8e842b1c7c4db5ef7bceb58dcdeaa08"
+    },
+    {
+      "path": "assets/events/ten-ten.svg",
+      "bytes": 1822,
+      "sha256": "3cd3212222edbe440b78ceac210a5d7696f2f0d2303483afb81a465f26ff8c4d"
+    },
+    {
+      "path": "assets/lightcone-key-art.svg",
+      "bytes": 3890,
+      "sha256": "708aab40afb64255de6ebbd2f6540298362b6dc1c822e79445c4d4c36ff0f40b"
+    },
+    {
+      "path": "assets/signals/bunny-solver.svg",
+      "bytes": 2117,
+      "sha256": "1e7ec58db6eee26f2ed488435bfd5dcfc6dd6fc934e4a1d86ef617b42f8eef0e"
+    },
+    {
+      "path": "assets/signals/hotswap-cartridge.svg",
+      "bytes": 1772,
+      "sha256": "fc3f0fed45cba8c21381cd9d914ca6c497912450b14fd9063dadd830413fd2e9"
+    },
+    {
+      "path": "assets/signals/orchid-coolant.svg",
+      "bytes": 1710,
+      "sha256": "c5246fa2b5de15d37b0b15159ba85750993b31ee4ba7343c4db5d793c0d38ddb"
+    },
+    {
+      "path": "assets/signals/problem-pan.svg",
+      "bytes": 1825,
+      "sha256": "c91fbb1dda284ef3f1ec65b6ac0a6ea8c1537cfdacbac97424bd70bfc112177b"
+    },
+    {
+      "path": "assets/signals/six-d-cassette.svg",
+      "bytes": 1813,
+      "sha256": "aa15aa43caf72070152c1e9e22f3e5e47679bd3aee7f8ac381ad8ca1c2b2591f"
+    },
+    {
+      "path": "assets/signals/ten-x-die.svg",
+      "bytes": 1784,
+      "sha256": "059abd42c2809c9e45ebb2551939de654004678cbc914eaa410e52c0caad4df7"
+    },
+    {
+      "path": "assets/signals/three-moons.svg",
+      "bytes": 1772,
+      "sha256": "24148c5b14f6419fcdd8c67dceeddfd38607e1f4b9cb06bb1b6def0d4fef63d4"
+    },
+    {
+      "path": "assets/signals/tiny-rocket.svg",
+      "bytes": 1919,
+      "sha256": "a7cdfaa4449f4d411e34c5a1227daa49c57b69d514a4372fefa60c4a38f38f9e"
+    },
+    {
+      "path": "assets/signals/warm-lamp.svg",
+      "bytes": 1683,
+      "sha256": "5bec96e3258d8412283a6cba81250053da3cc400d8e599a64c2485e3b1ee853a"
+    },
+    {
+      "path": "docs/GAME-CONTRACT.md",
+      "bytes": 12191,
+      "sha256": "46d3da2c9c8571f14ddf47ba9baf6ca5bf636e4cdb3de8912f7bc6bdc0531d26"
+    },
+    {
+      "path": "docs/REFERENCE-MAP.md",
+      "bytes": 3554,
+      "sha256": "c2e44f6e03d7522ad22c000ee07bebb57370f9f32b800ce07a5b0f95a59d3961"
+    },
+    {
+      "path": "index.html",
+      "bytes": 11208,
+      "sha256": "49519830fe5edad78fb807e3e7c835ac78092f54b72caad5741f3092190037a4"
+    },
+    {
+      "path": "package.json",
+      "bytes": 355,
+      "sha256": "fa88f3663ae1b0ae7f7aaf2e6f2de915995d167ae0a44fc3d76a6189c3f96b5d"
+    },
+    {
+      "path": "src/app.js",
+      "bytes": 35772,
+      "sha256": "76ddb731ce6ca820fa9a83194332db7a14df918257f9ae256b068f9c669f20c3"
+    },
+    {
+      "path": "src/content.js",
+      "bytes": 21184,
+      "sha256": "d1a969720e7ad8f51230f027c1395d7f4ba65c1d5a437c944faa3ee5b5a194f9"
+    },
+    {
+      "path": "src/game-engine.js",
+      "bytes": 14838,
+      "sha256": "a311759433be96daceca32f8a04bb7074266dcd298c074d16d1627cdcd8c6aa7"
+    },
+    {
+      "path": "src/styles.css",
+      "bytes": 45340,
+      "sha256": "95a53d2eeb46f851d79b9feb90d18169d096643d6ceb359867fe6a755db93776"
+    },
+    {
+      "path": "tests/balance-simulation.test.mjs",
+      "bytes": 5534,
+      "sha256": "673cfbea3fd49ed383722c6e8fa6d28898650183ee6dc8f2f5b3b1d83615ea25"
+    },
+    {
+      "path": "tests/browser-playthrough.mjs",
+      "bytes": 22771,
+      "sha256": "dd48b352ae2255be9eb4ef2de0b88c1631fb85470346b5bba3820fb3b863ede1"
+    },
+    {
+      "path": "tests/game-engine.test.mjs",
+      "bytes": 12028,
+      "sha256": "772b37ae34132fcb67ec743bbb8ef5c0cb1943b7dde1da674a25b1bf57a48124"
+    },
+    {
+      "path": "tests/static-contract.test.mjs",
+      "bytes": 3162,
+      "sha256": "a54f804e4dc6e43566a7a10f89982473f0d082c5d0b84fc2ec037cb88ecb74cf"
+    }
+  ],
+  "screenshots": [
+    {
+      "index": 1,
+      "name": "desktop-opening.png",
+      "bytes": 2080777,
+      "sha256": "ee98c1c67ca1d65329b834d45ccb370d7e57c3f40187249b8ac9704d5350c7fd",
+      "size": [
+        2732,
+        1536
+      ]
+    },
+    {
+      "index": 2,
+      "name": "desktop-active-tree.png",
+      "bytes": 1718404,
+      "sha256": "acad88f295e3585e89baab5c85760b9a352b08aa7328172b9ff526d3c27b175c",
+      "size": [
+        2732,
+        1536
+      ]
+    },
+    {
+      "index": 3,
+      "name": "desktop-event.png",
+      "bytes": 1004573,
+      "sha256": "55ba31664e267951c9087ad000cda6a72f985a7ad65bd336fd19a7c9a086058d",
+      "size": [
+        2732,
+        1536
+      ]
+    },
+    {
+      "index": 4,
+      "name": "desktop-signal-discovered.png",
+      "bytes": 1252576,
+      "sha256": "928781b92c118e4ee41cba2c3d5776825fb2624c299c2b130983775e0492e4a6",
+      "size": [
+        2732,
+        1536
+      ]
+    },
+    {
+      "index": 5,
+      "name": "desktop-victory.png",
+      "bytes": 2104789,
+      "sha256": "c67d8c51ca23c6281d9dcf617d031242348b86f6a69416588d1e926effc1f98c",
+      "size": [
+        2732,
+        1536
+      ]
+    },
+    {
+      "index": 6,
+      "name": "desktop-defeat.png",
+      "bytes": 2174709,
+      "sha256": "cda53d12f34af963b29414c5a3ab5b24742e6f7098d5d22b018a40bb07768cfc",
+      "size": [
+        2732,
+        1536
+      ]
+    },
+    {
+      "index": 7,
+      "name": "phone-tutorial.png",
+      "bytes": 155755,
+      "sha256": "3e3ccc9f9e0abd24a7dbdca496b6d114d1555117bd4cbb51628825d8c546e36c",
+      "size": [
+        780,
+        1330
+      ]
+    },
+    {
+      "index": 8,
+      "name": "phone-tree-inspector.png",
+      "bytes": 431493,
+      "sha256": "0e2e8fa368f3e71b851b2064f2db002ed992b4486fe53c92c4f4ff2f03bc1df9",
+      "size": [
+        780,
+        1330
+      ]
+    },
+    {
+      "index": 9,
+      "name": "phone-bunny-event.png",
+      "bytes": 453301,
+      "sha256": "9b3fbae04c68f36922f3dcb6b4de1c976cf3bc66120f5d762370a5665e9a28ee",
+      "size": [
+        780,
+        1330
+      ]
+    },
+    {
+      "index": 10,
+      "name": "phone-victory.png",
+      "bytes": 696560,
+      "sha256": "91145588fb47a84d40ded0cc918ed876483b70f0ed668121d90cc7fdfadaaba6",
+      "size": [
+        780,
+        1330
+      ]
+    },
+    {
+      "index": 11,
+      "name": "phone-defeat.png",
+      "bytes": 745850,
+      "sha256": "01071c603b2789ae18385138ac8b605a3471394b60dd2a3fb4772bbb0508f3cb",
+      "size": [
+        780,
+        1330
+      ]
+    }
+  ],
+  "browser-proof.json": {
+    "bytes": 5744,
+    "sha256": "264a1ec5f5803db615a366883596c41926081eab621663bc5641c1b414c1e3f8"
+  },
+  "contact_sheet": {
+    "path": "FINAL-CANDIDATE-CONTACT-SHEET.jpg",
+    "bytes": 429020,
+    "sha256": "f91de6264a2e28f2792764b218f39a2d11d7e67c88e63891384271c5c3eeba40"
+  },
+  "release_zip": {
+    "path": "LIGHTCONE-static-site-r3.zip",
+    "bytes": 53885,
+    "sha256": "ccdb44cb05efe1c50a291cba52f29290cc2f6199e89b700e8b2de955f14698e9"
+  }
+}

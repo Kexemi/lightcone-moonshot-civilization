@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+<title id="title">The 10× Die</title><desc id="desc">A many-sided die where every visible face reads ten times.</desc>
+<defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102a45"/><stop offset="1" stop-color="#050a14"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".55" stop-color="#ffd166"/><stop offset="1" stop-color="#c9822d"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9fbff"/><stop offset="1" stop-color="#65d8ff"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1ffe9"/><stop offset="1" stop-color="#70e1a1"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="160" cy="160" r="118" fill="url(#night)" stroke="#ffd166" stroke-opacity=".5" stroke-width="4"/>
+<path d="M160 55l87 55-22 112-65 45-78-48-12-108z" fill="#233c55" stroke="url(#gold)" stroke-width="6"/>
+<path d="M160 55v93l87-38M160 148L82 219M160 148l65 74M70 111l90 37" fill="none" stroke="#ffd166" stroke-opacity=".45" stroke-width="4"/>
+<text x="115" y="130" fill="#fff0a6" font-family="monospace" font-size="33" font-weight="bold">10×</text><text x="169" y="190" fill="#70e1a1" font-family="monospace" font-size="31" font-weight="bold">10×</text><text x="106" y="225" fill="#65d8ff" font-family="monospace" font-size="25" font-weight="bold">10×</text>
+<circle cx="69" cy="63" r="5" fill="#b99cff" filter="url(#glow)"/><circle cx="259" cy="240" r="5" fill="#70e1a1"/>
+</svg>

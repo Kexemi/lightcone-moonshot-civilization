@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+<title id="title">The Solver’s Bunny</title><desc id="desc">A rabbit in a tiny spacesuit carrying a wrench instead of a weapon.</desc>
+<defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102a45"/><stop offset="1" stop-color="#050a14"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".55" stop-color="#ffd166"/><stop offset="1" stop-color="#c9822d"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9fbff"/><stop offset="1" stop-color="#65d8ff"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1ffe9"/><stop offset="1" stop-color="#70e1a1"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="160" cy="166" r="112" fill="url(#night)" stroke="#65d8ff" stroke-opacity=".45" stroke-width="4"/>
+<ellipse cx="160" cy="205" rx="76" ry="72" fill="#e9f5f4" stroke="#92c8c6" stroke-width="5"/>
+<path d="M116 139C90 84 105 38 126 48c18 9 23 65 24 91M174 139c1-55 10-100 32-91 22 10 8 58-9 97" fill="#e9f5f4" stroke="#92c8c6" stroke-width="5"/>
+<ellipse cx="151" cy="157" rx="50" ry="42" fill="#f5fbfa"/><circle cx="135" cy="152" r="6" fill="#102a45"/><circle cx="174" cy="152" r="6" fill="#102a45"/>
+<path d="M152 169l8 7 8-7" fill="none" stroke="#ff8f8f" stroke-width="5" stroke-linecap="round"/>
+<path d="M94 195h132v77H94z" fill="#193d56" stroke="#65d8ff" stroke-width="4" rx="32"/>
+<circle cx="160" cy="230" r="21" fill="#081427" stroke="#ffd166" stroke-width="4"/><path d="M152 230l8 8 14-18" fill="none" stroke="#70e1a1" stroke-width="5"/>
+<path d="M211 223l35-29 9 10-33 31m23-40l-8-11 9-8 10 12" fill="none" stroke="url(#gold)" stroke-width="7" stroke-linecap="round"/>
+<circle cx="93" cy="96" r="5" fill="#ffd166" filter="url(#glow)"/><circle cx="237" cy="117" r="4" fill="#70e1a1"/>
+</svg>

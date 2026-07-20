@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+<title id="title">Orchid Coolant</title><desc id="desc">A luminous orchid rooted in a circuit-board cooling loop.</desc>
+<defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102a45"/><stop offset="1" stop-color="#050a14"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".55" stop-color="#ffd166"/><stop offset="1" stop-color="#c9822d"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9fbff"/><stop offset="1" stop-color="#65d8ff"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1ffe9"/><stop offset="1" stop-color="#70e1a1"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="50" y="52" width="220" height="222" rx="35" fill="url(#night)" stroke="#70e1a1" stroke-opacity=".45" stroke-width="4"/>
+<path d="M65 228h45l15-25 21 42 21-65 21 47h65" fill="none" stroke="#65d8ff" stroke-width="6" stroke-linejoin="round"/>
+<path d="M160 224c-3-55 1-93 0-127" fill="none" stroke="#70e1a1" stroke-width="7"/>
+<path d="M158 148c-39 14-60-14-51-34 12-27 45-6 54 22-4-34 13-64 40-55 29 10 21 44-14 62 35-7 62 10 54 34-10 31-51 21-76-18-2 35-29 57-51 43-26-17-6-51 44-54z" fill="#b99cff" stroke="#f0dbff" stroke-width="4"/>
+<circle cx="160" cy="145" r="18" fill="url(#gold)"/><circle cx="87" cy="91" r="6" fill="#65d8ff" filter="url(#glow)"/><circle cx="236" cy="236" r="6" fill="#70e1a1"/>
+</svg>

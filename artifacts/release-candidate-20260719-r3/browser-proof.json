@@ -1,0 +1,193 @@
+{
+  "verdict": "PASS",
+  "desktop": {
+    "openingVisible": true,
+    "nodeCount": 36,
+    "availableCount": 6,
+    "viewportWidth": 1366,
+    "viewportHeight": 768,
+    "scrollWidth": 1366,
+    "scrollHeight": 768,
+    "inspectorVisible": false,
+    "primaryVisible": true,
+    "inspectorTop": 94,
+    "inspectorBottom": 672,
+    "inspectorHeight": 578,
+    "inspectorCss": {
+      "position": "absolute",
+      "top": "94px",
+      "right": "18px",
+      "bottom": "96px",
+      "left": "988px",
+      "width": "360px",
+      "height": "578px",
+      "maxHeight": "none",
+      "transform": "matrix(1, 0, 0, 1, 398, 0)"
+    },
+    "phoneMedia": false,
+    "visualViewport": {
+      "width": 1366,
+      "height": 768
+    },
+    "primaryTop": 394,
+    "primaryBottom": 448,
+    "minPrimaryTarget": 44,
+    "eventVisible": false,
+    "status": "playing"
+  },
+  "mobile": {
+    "openingVisible": false,
+    "nodeCount": 36,
+    "availableCount": 0,
+    "viewportWidth": 390,
+    "viewportHeight": 665,
+    "scrollWidth": 390,
+    "scrollHeight": 665,
+    "inspectorVisible": false,
+    "primaryVisible": false,
+    "inspectorTop": 687,
+    "inspectorBottom": 1046,
+    "inspectorHeight": 359,
+    "inspectorCss": {
+      "position": "absolute",
+      "top": "237.906px",
+      "right": "7px",
+      "bottom": "68px",
+      "left": "7px",
+      "width": "376px",
+      "height": "359.094px",
+      "maxHeight": "none",
+      "transform": "matrix(1, 0, 0, 1, 0, 449.094)"
+    },
+    "phoneMedia": true,
+    "visualViewport": {
+      "width": 390,
+      "height": 665
+    },
+    "primaryTop": 944,
+    "primaryBottom": 990,
+    "minPrimaryTarget": 44,
+    "eventVisible": false,
+    "status": "defeat-muddle"
+  },
+  "mission": {
+    "intent": "Focus a discovery · Open the Light Cone",
+    "pillars": "0 / 3 pillars",
+    "loop": "Focus → Advance → Adapt",
+    "step": "focus",
+    "loopSteps": 3
+  },
+  "victoryReceipt": {
+    "causes": [
+      "Abundant Intelligence",
+      "Climate Restoration",
+      "Disease-Free Century"
+    ],
+    "remedies": [
+      "Endgame pillar. +12 Insight, +3 Trust each epoch; −4 Muddle.",
+      "Endgame pillar. +10 Energy, +5 Trust each epoch; −12 Muddle.",
+      "Endgame pillar. +12 Trust each epoch; −10 Muddle."
+    ],
+    "pillars": "3 / 3 pillars",
+    "horizontalOverflow": false
+  },
+  "defeatReceipt": {
+    "causes": [
+      "Agent Swarms",
+      "Computation",
+      "Hardwire the champion · Model Monday"
+    ],
+    "remedies": [
+      "Agent Swarms increased coordination pressure. Pair it earlier with Agency, Life, or Plenty discoveries that reduce Muddle.",
+      "Computation increased coordination pressure. Pair it earlier with Agency, Life, or Plenty discoveries that reduce Muddle.",
+      "This choice accelerated Muddle. On the next run, compare its short-term gain against the alternative’s Trust or verification benefit."
+    ],
+    "horizontalOverflow": false
+  },
+  "phoneMission": {
+    "intent": "Focus a discovery · Open the Light Cone",
+    "pillars": "0 / 3 pillars",
+    "loop": "Focus → Advance → Adapt",
+    "hud": {
+      "left": 7,
+      "right": 281,
+      "top": 92,
+      "bottom": 170,
+      "scrollWidth": 272,
+      "clientWidth": 272
+    },
+    "children": [
+      {
+        "text": "",
+        "left": 16,
+        "right": 24,
+        "top": 105,
+        "bottom": 113,
+        "scrollWidth": 8,
+        "clientWidth": 8
+      },
+      {
+        "text": "CURRENT INTENTFocus a discovery · Open the Light Cone",
+        "left": 31,
+        "right": 272,
+        "top": 100.59375,
+        "bottom": 124.28125,
+        "scrollWidth": 241,
+        "clientWidth": 241
+      },
+      {
+        "text": "0 / 3 pillars",
+        "left": 31,
+        "right": 109.40625,
+        "top": 128.46875,
+        "bottom": 148.46875,
+        "scrollWidth": 76,
+        "clientWidth": 76
+      },
+      {
+        "text": "Focus → Advance → Adapt",
+        "left": 31,
+        "right": 126.90625,
+        "top": 152.65625,
+        "bottom": 161.40625,
+        "scrollWidth": 96,
+        "clientWidth": 96
+      }
+    ],
+    "toastOverlap": false
+  },
+  "phoneVictory": {
+    "causes": [
+      "Abundant Intelligence",
+      "Climate Restoration",
+      "Disease-Free Century"
+    ],
+    "scrollable": true,
+    "buttonTop": 595,
+    "buttonBottom": 641,
+    "horizontalOverflow": false
+  },
+  "phoneDefeat": {
+    "causes": [
+      "Agent Swarms",
+      "Computation",
+      "Hardwire the champion · Model Monday"
+    ],
+    "buttonTop": 619,
+    "buttonBottom": 665,
+    "horizontalOverflow": false
+  },
+  "screenshots": [
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\desktop-opening.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\desktop-active-tree.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\desktop-event.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\desktop-signal-discovered.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\desktop-victory.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\desktop-defeat.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\phone-tutorial.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\phone-tree-inspector.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\phone-bunny-event.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\phone-victory.png",
+    "C:\\Users\\receg\\AI-OS\\Repos\\Moonshot-Civilization\\artifacts\\browser\\phone-defeat.png"
+  ]
+}

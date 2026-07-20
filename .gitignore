@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+
+# Mutable browser output; immutable release candidates remain tracked.
+artifacts/browser/
+
+# Local browser/server profiles and transient packages.
+.lightcone-chrome-*/
+.tmp/
+dist/

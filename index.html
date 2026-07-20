@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <meta name="theme-color" content="#071020" />
+  <meta name="description" content="Guide a young civilization through six eras of nonviolent moonshots before Muddle closes the horizon." />
+  <title>LIGHTCONE — A Civilization of Moonshots</title>
+  <link rel="stylesheet" href="src/styles.css?v=20260719a" />
+</head>
+<body>
+  <main id="game" class="game-stage" data-game="lightcone" data-era="0" data-status="playing">
+    <div class="sky" aria-hidden="true">
+      <div class="stars stars-far"></div>
+      <div class="stars stars-near"></div>
+      <div class="aurora"></div>
+      <div class="sunrise"></div>
+      <div class="horizon horizon-back"></div>
+      <div class="horizon horizon-front"></div>
+      <div class="civilization-silhouette" id="civilizationSilhouette"></div>
+      <div class="world-glow"></div>
+    </div>
+
+    <header class="resource-rail" aria-label="Civilization state">
+      <button class="wordmark" id="openAbout" type="button" aria-label="About LIGHTCONE">
+        <span class="mark-orbit" aria-hidden="true"></span>
+        <span><strong>LIGHTCONE</strong><small>civilization of moonshots</small></span>
+      </button>
+      <div class="resource-cluster" aria-label="Resources">
+        <div class="resource insight" data-resource="insight"><span aria-hidden="true">◉</span><b id="insightValue">10</b><small>Insight <em id="insightRate">+2</em></small></div>
+        <div class="resource energy" data-resource="energy"><span aria-hidden="true">ϟ</span><b id="energyValue">10</b><small>Energy <em id="energyRate">+2</em></small></div>
+        <div class="resource trust" data-resource="trust"><span aria-hidden="true">◇</span><b id="trustValue">10</b><small>Trust <em id="trustRate">+2</em></small></div>
+      </div>
+      <div class="epoch-block">
+        <small id="eraName">SPARK</small>
+        <strong>Epoch <span id="epochValue">1</span><i>/30</i></strong>
+      </div>
+      <div class="muddle-block" aria-label="Muddle pressure">
+        <div><small>Muddle</small><strong id="muddleValue">12</strong><em id="muddleRate">+3 / epoch</em></div>
+        <div class="muddle-track"><span id="muddleFill"></span><i aria-hidden="true"></i></div>
+      </div>
+    </header>
+
+    <section id="missionHud" class="mission-hud" aria-label="Current civilization intent" aria-live="polite">
+      <span class="mission-pulse" aria-hidden="true"></span>
+      <div><small>CURRENT INTENT</small><strong id="missionIntent">Open the Light Cone</strong></div>
+      <span id="pillarProgress" class="pillar-progress">0 / 3 pillars</span>
+      <span id="loopHint" class="loop-hint">Focus → Advance → Adapt</span>
+    </section>
+
+    <section class="tree-stage" aria-label="Technology constellation">
+      <div id="treeViewport" class="tree-viewport" tabindex="0" aria-label="Pan and zoom the research constellation">
+        <div id="treeWorld" class="tree-world">
+          <div id="eraBands" class="era-bands" aria-hidden="true"></div>
+          <div id="laneLabels" class="lane-labels" aria-hidden="true"></div>
+          <svg id="edgeLayer" class="edge-layer" viewBox="0 0 2440 1260" width="2440" height="1260" aria-hidden="true"></svg>
+          <div id="signalLayer" class="signal-layer" aria-label="Hidden signals"></div>
+          <div id="nodeLayer" class="node-layer" role="tree" aria-label="Technology tree"></div>
+        </div>
+        <div class="drag-hint" id="dragHint"><span aria-hidden="true">↔</span> drag the sky · pinch or zoom</div>
+      </div>
+
+      <aside class="lane-key" id="laneKey" aria-label="Discovery lanes"></aside>
+
+      <div class="camera-tools" aria-label="Constellation camera controls">
+        <button id="zoomOut" type="button" aria-label="Zoom out">−</button>
+        <button id="zoomIn" type="button" aria-label="Zoom in">+</button>
+        <button id="focusAvailable" type="button"><span aria-hidden="true">⌖</span><b>next</b></button>
+        <button id="signalLens" type="button" aria-pressed="false"><span aria-hidden="true">◌</span><b>signals</b></button>
+      </div>
+
+      <button class="advance-control" id="advanceEpoch" type="button">
+        <span><small id="advanceKicker">FOCUS OPEN</small><strong id="advanceLabel">Advance epoch</strong></span>
+        <i aria-hidden="true">→</i>
+      </button>
+
+      <div class="action-whisper" id="actionWhisper" aria-live="polite">A young civilization wakes beneath an unfinished sky.</div>
+    </section>
+
+    <aside id="nodeInspector" class="node-inspector" data-open="false" aria-label="Selected discovery" aria-live="polite">
+      <button id="closeInspector" class="close-button" type="button" aria-label="Close discovery details">×</button>
+      <div class="inspector-lane" id="inspectorLane">MIND · SPARK</div>
+      <div class="inspector-heading">
+        <span id="inspectorIcon" aria-hidden="true">?</span>
+        <div><h2 id="inspectorTitle">Curiosity</h2><p id="inspectorStatus">available</p></div>
+      </div>
+      <p class="inspector-summary" id="inspectorSummary"></p>
+      <div class="cost-row" id="inspectorCosts" aria-label="Research costs"></div>
+      <div class="effect-box"><small>WHAT CHANGES</small><p id="inspectorEffect"></p></div>
+      <div class="prereq-box"><small>PATH</small><p id="inspectorPrereqs"></p></div>
+      <div class="eureka-box"><small>EUREKA SIGNAL</small><p id="inspectorEureka"></p></div>
+      <button id="researchButton" class="research-button" type="button"><span>Focus discovery</span><i aria-hidden="true">✦</i></button>
+    </aside>
+
+    <section id="eventStage" class="event-stage" data-open="false" hidden aria-label="Civilization dilemma" aria-live="assertive">
+      <div class="event-backdrop"></div>
+      <article class="event-card">
+        <div class="event-art"><img id="eventImage" alt="" /></div>
+        <div class="event-copy">
+          <p class="eyebrow" id="eventKicker">A choice arrives</p>
+          <h2 id="eventTitle">Model Monday</h2>
+          <p id="eventBody"></p>
+          <div id="eventChoices" class="event-choices"></div>
+        </div>
+      </article>
+    </section>
+
+    <section id="eraCurtain" class="era-curtain" data-open="false" hidden aria-live="polite">
+      <div class="era-rings" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p id="eraNumber">ERA II</p>
+      <h2 id="eraCurtainName">ACCELERATION</h2>
+      <span id="eraCurtainSubtitle">Knowledge begins moving faster than memory.</span>
+    </section>
+
+    <section id="signalArchive" class="signal-archive" data-open="false" hidden aria-label="Signal archive">
+      <div class="archive-header"><div><p class="eyebrow">OPTIONAL TRANSMISSIONS</p><h2>Signal Archive</h2></div><button id="closeArchive" class="close-button" type="button" aria-label="Close signal archive">×</button></div>
+      <p class="archive-intro">The future leaves jokes in the margins. Find them in the constellation; none are required to win.</p>
+      <div id="archiveGrid" class="archive-grid"></div>
+    </section>
+
+    <section id="endingScreen" class="ending-screen" data-open="false" hidden aria-live="assertive">
+      <div class="ending-sky" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="ending-copy">
+        <p class="eyebrow" id="endingKicker">THE LIGHT CONE OPENS</p>
+        <h2 id="endingTitle">A future remains reachable.</h2>
+        <p id="endingBody"></p>
+        <div id="endingLessons" class="ending-lessons" aria-label="What shaped this outcome"></div>
+        <div class="ending-score"><span>civilization score</span><strong id="endingScore">0</strong></div>
+        <div id="endingStats" class="ending-stats"></div>
+        <button id="restartButton" class="research-button" type="button"><span>Begin another civilization</span><i aria-hidden="true">↻</i></button>
+      </div>
+    </section>
+
+    <section id="openingScreen" class="opening-screen" data-open="true" aria-label="Begin LIGHTCONE">
+      <div class="opening-orbit" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
+      <div class="opening-key-art" aria-hidden="true"><img src="assets/lightcone-key-art.svg" alt="" /></div>
+      <div class="opening-copy">
+        <div class="opening-logo"><span class="mark-orbit" aria-hidden="true"></span><strong>LIGHTCONE</strong></div>
+        <p class="eyebrow">A NONVIOLENT CIVILIZATION RUN</p>
+        <h1>Build what makes<br /><em>more futures possible.</em></h1>
+        <p>You have 30 epochs. Focus discoveries. Survive the Muddle. Join three moonshots and open the Future Light Cone.</p>
+        <div class="opening-pillars"><span>◉ insight</span><span>ϟ energy</span><span>◇ trust</span></div>
+        <button id="startButton" class="start-button" type="button"><span>Begin Epoch 1</span><i aria-hidden="true">→</i></button>
+        <button id="continueButton" class="continue-button" type="button" hidden>Continue saved civilization</button>
+      </div>
+    </section>
+
+    <section id="tutorial" class="tutorial" data-open="false" hidden aria-live="polite">
+      <p class="eyebrow" id="tutorialStep">FIRST SIGNAL · 1/3</p>
+      <h2 id="tutorialTitle">Open the Light Cone.</h2>
+      <p id="tutorialCopy">Reach three endgame pillars, then focus the final discovery before Muddle reaches 100.</p>
+      <div class="tutorial-loop" aria-label="Core game loop">
+        <span><b>1</b><strong>Focus</strong><small>spend resources on one glowing discovery</small></span>
+        <span><b>2</b><strong>Advance</strong><small>collect yield while Muddle grows</small></span>
+        <span><b>3</b><strong>Adapt</strong><small>resolve dilemmas and change your route</small></span>
+      </div>
+      <div class="tutorial-actions"><button id="skipTutorial" type="button">skip</button><button id="nextTutorial" type="button">show me</button></div>
+    </section>
+
+    <section id="aboutPanel" class="about-panel" data-open="false" hidden aria-label="About this game">
+      <button id="closeAbout" class="close-button" type="button" aria-label="Close about panel">×</button>
+      <p class="eyebrow">WHY THIS EXISTS</p>
+      <h2>A fan answered the outro challenge.</h2>
+      <p>Episode 272 asked listeners for a Moonshots-themed, nonviolent Civilization technology-tree game. No mockup or rules appeared on screen, so this is an original interpretation: optimistic pressure, real trade-offs, hidden jokes and a civilization that wins by solving rather than conquering.</p>
+      <p class="disclaimer"><strong>Unofficial fan-made tribute.</strong> Not affiliated with or endorsed by Moonshots, Peter Diamandis, the Civilization game franchise, Firaxis, 2K, or their owners. All game art, code and copy are original.</p>
+      <div class="about-actions"><button id="soundToggle" type="button" aria-pressed="false">sound on</button><button id="resetTutorial" type="button">replay guidance</button></div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script type="module" src="src/app.js?v=20260719a"></script>
+</body>
+</html>
