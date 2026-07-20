@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560" role="img" aria-labelledby="title desc">
+<title id="title">The Forecast That Heard Itself</title><desc id="desc">A forecast line escapes its chart and bends a miniature city toward itself.</desc>
+<defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102a45"/><stop offset="1" stop-color="#050a14"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".55" stop-color="#ffd166"/><stop offset="1" stop-color="#c9822d"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9fbff"/><stop offset="1" stop-color="#65d8ff"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1ffe9"/><stop offset="1" stop-color="#70e1a1"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="520" height="560" fill="url(#night)"/><path d="M53 410h414M75 421V100" stroke="#8fa6bb" stroke-width="5" opacity=".55"/><path d="M83 362c75-37 109-49 151-124 47-83 103-62 190-145" fill="none" stroke="#65d8ff" stroke-width="10" filter="url(#glow)"/>
+<path d="M421 93l-48 7 32 36z" fill="#65d8ff"/>
+<path d="M326 454v-91h38v91M377 454V319h39v135M429 454v-64h35v64M274 454v-54h38v54" fill="#183a4d" stroke="#70e1a1" stroke-width="4"/>
+<path d="M423 92c35 75 45 165-22 239" fill="none" stroke="#ff8f8f" stroke-width="8" stroke-dasharray="10 10"/><path d="M405 330l-8-40-32 23z" fill="#ff8f8f"/>
+<circle cx="230" cy="238" r="19" fill="#ffd166"/><path d="M230 257v60M205 279h50" stroke="#ffd166" stroke-width="8" stroke-linecap="round"/>
+</svg>

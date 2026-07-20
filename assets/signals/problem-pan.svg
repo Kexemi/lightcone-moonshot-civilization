@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+<title id="title">Golden Problem Pan</title><desc id="desc">A golden skillet holding a little glowing knot that is being cooked into a check mark.</desc>
+<defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102a45"/><stop offset="1" stop-color="#050a14"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".55" stop-color="#ffd166"/><stop offset="1" stop-color="#c9822d"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9fbff"/><stop offset="1" stop-color="#65d8ff"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1ffe9"/><stop offset="1" stop-color="#70e1a1"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<circle cx="150" cy="166" r="106" fill="url(#night)" stroke="#ffd166" stroke-opacity=".5" stroke-width="4"/>
+<ellipse cx="142" cy="183" rx="83" ry="58" fill="url(#gold)" stroke="#fff0a6" stroke-width="5"/>
+<ellipse cx="142" cy="174" rx="67" ry="39" fill="#5a3519"/><path d="M213 190l74 31-10 23-77-39" fill="url(#gold)" stroke="#c9822d" stroke-width="4"/>
+<path d="M105 174c17-26 36 30 52-2s35 20 45-9" fill="none" stroke="#ff8f8f" stroke-width="10" stroke-linecap="round"/>
+<path d="M118 179l22 22 46-56" fill="none" stroke="#70e1a1" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+<path d="M113 105c-15-18 9-29 1-45M151 104c-14-18 11-29 3-47M188 108c-14-16 10-27 3-42" fill="none" stroke="#d9fbff" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+</svg>

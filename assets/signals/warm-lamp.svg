@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+<title id="title">Lamp of Long Calls</title><desc id="desc">A warm table lamp casting a cone of light shaped like a future light cone.</desc>
+<defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102a45"/><stop offset="1" stop-color="#050a14"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0a6"/><stop offset=".55" stop-color="#ffd166"/><stop offset="1" stop-color="#c9822d"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9fbff"/><stop offset="1" stop-color="#65d8ff"/></linearGradient>
+  <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1ffe9"/><stop offset="1" stop-color="#70e1a1"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x="68" y="45" width="184" height="232" rx="30" fill="url(#night)" stroke="#ffd166" stroke-opacity=".4" stroke-width="4"/>
+<path d="M112 129h96l-18-64h-60z" fill="url(#gold)" stroke="#fff0a6" stroke-width="4"/>
+<path d="M160 130v91M130 241h60" stroke="#e1b45f" stroke-width="8" stroke-linecap="round"/>
+<path d="M113 130L73 266h174l-39-136z" fill="#ffd166" opacity=".12"/>
+<circle cx="160" cy="124" r="10" fill="#fff0a6" filter="url(#glow)"/>
+<path d="M95 231c17-29 38-42 65-42s50 15 67 42" fill="none" stroke="#65d8ff" stroke-width="4" stroke-dasharray="6 7"/>
+<circle cx="97" cy="230" r="5" fill="#70e1a1"/><circle cx="225" cy="230" r="5" fill="#b99cff"/>
+</svg>
